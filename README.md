@@ -75,7 +75,7 @@ Currently developing a 9-part course on installing and managing an Open Source D
 ## 📌 Featured Projects
 
 - 🎓 [Talk Academy](https://github.com/dlomakov/talk_academy) LMS & CRM — production-ready educational platform (250+ users)  
-- 📘 [Data Platform Course](https://github.com/dlomakov/data_academy) — practical step-by-step guide to deploy your own Big Data Platform
+- 📘 [Data Platform Course](https://github.com/dlomakov/hadoop_data_platform) — practical step-by-step guide to deploy your own Big Data Platform
 - ⚙️ [DE-tools](https://github.com/dlomakov/de_tools) - pack of utils and mini-frameworks for Data Engineers working with Apache Spark and Hadoop.
 
 ---
